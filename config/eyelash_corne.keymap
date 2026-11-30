@@ -88,9 +88,9 @@
             key-positions = <1 15 29>;
         };
 
-        ty_caps {
+        a_semi_caps {
             bindings = <&caps_word>;
-            key-positions = <5 7>;
+            key-positions = <14 26>;
         };
     };
 
