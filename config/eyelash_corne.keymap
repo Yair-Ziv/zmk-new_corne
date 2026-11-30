@@ -28,6 +28,8 @@
 
 &soft_off { hold-time-ms = <2000>; };
 
+&caps_word { continue-list = <UNDERSCORE MINUS BSPC DEL>; };
+
 / {
     behaviors {
         td_copy_paste: td_copy_paste {
@@ -86,11 +88,13 @@
         softoff {
             bindings = <&soft_off>;
             key-positions = <1 15 29>;
+            require-prior-idle-ms = <150>;
         };
 
         a_semi_caps {
             bindings = <&caps_word>;
             key-positions = <14 26>;
+            require-prior-idle-ms = <150>;
         };
     };
 
