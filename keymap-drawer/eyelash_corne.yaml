@@ -248,5 +248,5 @@ layers:
 combos:
 - p: [1, 15, 29]
   k: '&soft_off'
-- p: [5, 7]
+- p: [14, 26]
   k: $$mdi:alpha-w-box$$
