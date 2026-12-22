@@ -91,9 +91,9 @@
             require-prior-idle-ms = <150>;
         };
 
-        a_semi_caps {
+        qp_caps {
             bindings = <&caps_word>;
-            key-positions = <14 26>;
+            key-positions = <1 11>;
             require-prior-idle-ms = <150>;
         };
     };
